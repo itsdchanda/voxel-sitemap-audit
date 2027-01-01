@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Voxel Sitemap Audit — local-first XML sitemap QA</title>
+    <meta
+      name="description"
+      content="Audit XML sitemaps in your browser or CLI. Fifteen checks for limits, origins, lastmod values, duplicates and unsafe XML. No uploads, accounts or telemetry."
+    />
+    <link rel="canonical" href="http://localhost:3000/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Voxel Sitemap Audit" />
+    <meta property="og:title" content="Voxel Sitemap Audit — local-first XML sitemap QA" />
+    <meta
+      property="og:description"
+      content="Audit XML sitemaps in your browser or CLI. No uploads, accounts or telemetry."
+    />
+    <meta property="og:image" content="/og.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="robots" content="index, follow" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="max-width: 42rem; margin: 4rem auto; padding: 0 1.5rem; font-family: system-ui, sans-serif">
+        <h1>Voxel Sitemap Audit</h1>
+        <p>
+          The browser audit workspace needs JavaScript because every sitemap is parsed on your own device. The
+          dependency-free Python CLI provides the same checks without a browser:
+        </p>
+        <pre>python3 voxel_sitemap_audit.py sitemap.xml --site https://example.com --strict</pre>
+        <p>Source, check reference and license: https://github.com/itsdchanda/voxel-sitemap-audit</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

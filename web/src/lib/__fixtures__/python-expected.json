@@ -1,0 +1,166 @@
+{
+  "errors": 13,
+  "files": [
+    {
+      "entries": 3,
+      "file": "clean.xml",
+      "kind": "urlset"
+    },
+    {
+      "entries": 13,
+      "file": "mixed.xml",
+      "kind": "urlset"
+    },
+    {
+      "entries": 2,
+      "file": "index.xml",
+      "kind": "sitemapindex"
+    },
+    {
+      "entries": 0,
+      "file": "empty.xml",
+      "kind": "urlset"
+    },
+    {
+      "entries": 1,
+      "file": "bom.xml",
+      "kind": "urlset"
+    }
+  ],
+  "issues": [
+    {
+      "code": "duplicate-loc",
+      "file": "mixed.xml",
+      "message": "Location occurs more than once in supplied files.",
+      "severity": "warning",
+      "url": "https://example.com/pricing"
+    },
+    {
+      "code": "invalid-lastmod",
+      "file": "mixed.xml",
+      "message": "Use an ISO date or timezone-aware date-time.",
+      "severity": "warning",
+      "url": "https://example.com/pricing"
+    },
+    {
+      "code": "invalid-url",
+      "file": "mixed.xml",
+      "message": "Expected an absolute HTTP(S) URL without credentials or fragments.",
+      "severity": "error",
+      "url": "/relative-path"
+    },
+    {
+      "code": "invalid-url",
+      "file": "mixed.xml",
+      "message": "Expected an absolute HTTP(S) URL without credentials or fragments.",
+      "severity": "error",
+      "url": "https://example.com/legal#terms"
+    },
+    {
+      "code": "invalid-url",
+      "file": "mixed.xml",
+      "message": "Expected an absolute HTTP(S) URL without credentials or fragments.",
+      "severity": "error",
+      "url": "https://demo:demo-pass@example.com/private"
+    },
+    {
+      "code": "invalid-url",
+      "file": "mixed.xml",
+      "message": "Expected an absolute HTTP(S) URL without credentials or fragments.",
+      "severity": "error",
+      "url": "https://example.com:99999/port"
+    },
+    {
+      "code": "origin-mismatch",
+      "file": "mixed.xml",
+      "message": "URL origin differs from the supplied site origin.",
+      "severity": "warning",
+      "url": "https://shop.example.net/products/widget"
+    },
+    {
+      "code": "missing-loc",
+      "file": "mixed.xml",
+      "message": "Each entry needs exactly one nonempty loc.",
+      "severity": "error",
+      "url": null
+    },
+    {
+      "code": "missing-loc",
+      "file": "mixed.xml",
+      "message": "Each entry needs exactly one nonempty loc.",
+      "severity": "error",
+      "url": null
+    },
+    {
+      "code": "url-length",
+      "file": "mixed.xml",
+      "message": "Location must be shorter than 2048 characters.",
+      "severity": "error",
+      "url": "https://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "code": "missing-loc",
+      "file": "mixed.xml",
+      "message": "Each entry needs exactly one nonempty loc.",
+      "severity": "error",
+      "url": null
+    },
+    {
+      "code": "invalid-lastmod",
+      "file": "mixed.xml",
+      "message": "Use an ISO date or timezone-aware date-time.",
+      "severity": "warning",
+      "url": "https://example.com/no-timezone"
+    },
+    {
+      "code": "invalid-url",
+      "file": "mixed.xml",
+      "message": "Expected an absolute HTTP(S) URL without credentials or fragments.",
+      "severity": "error",
+      "url": "https://example.com/space in path"
+    },
+    {
+      "code": "mixed-origins",
+      "file": "mixed.xml",
+      "message": "Multiple origins in this file; verify cross-site submission authorization.",
+      "severity": "warning",
+      "url": null
+    },
+    {
+      "code": "empty",
+      "file": "empty.xml",
+      "message": "No sitemap entries.",
+      "severity": "warning",
+      "url": null
+    },
+    {
+      "code": "root",
+      "file": "wrong-root.xml",
+      "message": "Expected sitemap namespace and urlset or sitemapindex.",
+      "severity": "error",
+      "url": null
+    },
+    {
+      "code": "unsafe-xml",
+      "file": "unsafe.xml",
+      "message": "DOCTYPE and ENTITY declarations are not supported.",
+      "severity": "error",
+      "url": null
+    },
+    {
+      "code": "xml-parse",
+      "file": "malformed.xml",
+      "message": "mismatched tag: line 3, column 40",
+      "severity": "error",
+      "url": null
+    },
+    {
+      "code": "encoding",
+      "file": "bad-encoding.xml",
+      "message": "Sitemap must be UTF-8 XML.",
+      "severity": "error",
+      "url": null
+    }
+  ],
+  "warnings": 6
+}

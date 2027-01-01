@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Voxel Sitemap Audit">
+  <defs>
+    <radialGradient id="pink" cx="12%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#FFE9F2" />
+      <stop offset="100%" stop-color="#FFE9F2" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="violet" cx="92%" cy="4%" r="70%">
+      <stop offset="0%" stop-color="#ECE6FF" />
+      <stop offset="100%" stop-color="#ECE6FF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#FFFFFF" />
+  <rect width="1200" height="630" fill="url(#pink)" />
+  <rect width="1200" height="630" fill="url(#violet)" />
+
+  <g transform="translate(80 74)">
+    <g transform="scale(1.5)">
+      <path d="M16 2 29 9.5 16 17 3 9.5z" fill="#5B3DF5" />
+      <path d="M3 9.5 16 17v13L3 22.5z" fill="#FF4D97" />
+      <path d="M29 9.5v13L16 30V17z" fill="#0A0A0C" />
+    </g>
+    <text x="64" y="33" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#0A0A0C" letter-spacing="-1">
+      Voxel
+    </text>
+    <text x="152" y="33" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="400" fill="#6D6D7A" letter-spacing="-0.5">
+      Sitemap Audit
+    </text>
+    <circle cx="352" cy="26" r="6" fill="#FF4D97" />
+  </g>
+
+  <text x="80" y="290" font-family="Helvetica, Arial, sans-serif" font-size="82" font-weight="800" fill="#0A0A0C" letter-spacing="-3.4">
+    Catch sitemap errors
+  </text>
+  <text x="80" y="386" font-family="Helvetica, Arial, sans-serif" font-size="82" font-weight="800" fill="#5B3DF5" letter-spacing="-3.4">
+    before they ship.
+  </text>
+
+  <text x="80" y="452" font-family="Helvetica, Arial, sans-serif" font-size="27" fill="#3D3D47">
+    Fifteen checks for limits, origins, lastmod values and duplicate URLs.
+  </text>
+  <text x="80" y="492" font-family="Helvetica, Arial, sans-serif" font-size="27" fill="#3D3D47">
+    Parsed in your browser — no uploads, accounts or telemetry.
+  </text>
+
+  <g transform="translate(80 528)">
+    <rect width="336" height="52" rx="26" fill="#0A0A0C" />
+    <text x="30" y="34" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#FFFFFF">
+      Audit a sitemap
+    </text>
+    <path d="M286 26h26M303 20l9 6-9 6" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  </g>
+  <g transform="translate(440 528)">
+    <rect width="308" height="52" rx="26" fill="#FFFFFF" stroke="#D8D8E2" />
+    <text x="28" y="34" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#0A0A0C">
+      Local-first · MIT licensed
+    </text>
+  </g>
+</svg>

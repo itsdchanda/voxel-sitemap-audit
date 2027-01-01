@@ -1,0 +1,14 @@
+{
+  "expectedOrigin": "https://example.com",
+  "files": [
+    "clean.xml",
+    "mixed.xml",
+    "index.xml",
+    "empty.xml",
+    "wrong-root.xml",
+    "unsafe.xml",
+    "malformed.xml",
+    "bom.xml",
+    "bad-encoding.xml"
+  ]
+}

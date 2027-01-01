@@ -1,0 +1,44 @@
+[
+  {
+    "path": "/",
+    "title": "Voxel Sitemap Audit — local-first XML sitemap QA",
+    "description": "Audit XML sitemaps in your browser or CLI. Fifteen checks for limits, origins, lastmod values, duplicates and unsafe XML. No uploads, accounts or telemetry.",
+    "priority": "1.0",
+    "changefreq": "monthly"
+  },
+  {
+    "path": "/audit",
+    "title": "Audit workspace — Voxel Sitemap Audit",
+    "description": "Drop multiple XML sitemaps or paste XML, set an expected origin and strict mode, then review, filter and export a full sitemap audit report.",
+    "priority": "0.9",
+    "changefreq": "monthly"
+  },
+  {
+    "path": "/reports",
+    "title": "Local audit history and comparison — Voxel Sitemap Audit",
+    "description": "Opt in to browser-local audit history, compare two runs by issue code and delete individual runs or all stored history at any time.",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "path": "/docs",
+    "title": "Check reference — Voxel Sitemap Audit",
+    "description": "Every sitemap check with its severity, what it means, how to fix it and how it maps to the Python CLI. Includes limits, exit codes and documented limitations.",
+    "priority": "0.8",
+    "changefreq": "monthly"
+  },
+  {
+    "path": "/privacy",
+    "title": "Privacy — Voxel Sitemap Audit",
+    "description": "How Voxel Sitemap Audit keeps sitemap contents on your device: no uploads, no cookies, no analytics, no accounts and no outbound requests.",
+    "priority": "0.5",
+    "changefreq": "yearly"
+  },
+  {
+    "path": "/about",
+    "title": "About — Voxel Sitemap Audit",
+    "description": "A privacy-first sitemap QA tool from Voxel Networks, published under the MIT license with a dependency-free Python CLI and a browser workspace.",
+    "priority": "0.5",
+    "changefreq": "yearly"
+  }
+]
