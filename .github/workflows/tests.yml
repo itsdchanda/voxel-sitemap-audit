@@ -16,3 +16,5 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - run: python -m unittest discover -s tests -v
+      - name: Audit example sitemap in strict mode
+        run: python voxel_sitemap_audit.py examples/valid.xml --site https://example.com --strict
