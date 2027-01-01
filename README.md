@@ -38,3 +38,7 @@ We welcome small reproducible bug reports, fixtures using example.com, and tests
 ## License
 
 MIT. See [LICENSE](LICENSE). No customer project code or assets are included. Project maintained independently by Voxel Networks / Debarghya Chanda.
+
+## Complementary release checks
+
+After checking the XML sitemap, run [Voxel Release Check](https://github.com/itsdchanda/voxel-release-check) against your static build directory to identify missing page metadata, broken local links and basic image accessibility issues. Both tools operate locally, without network calls.
