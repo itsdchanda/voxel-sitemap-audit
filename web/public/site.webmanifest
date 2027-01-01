@@ -1,0 +1,15 @@
+{
+  "name": "Voxel Sitemap Audit",
+  "short_name": "Sitemap Audit",
+  "description": "Local-first XML sitemap QA in the browser. No uploads, accounts or telemetry.",
+  "start_url": "/audit",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "/favicon-32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
