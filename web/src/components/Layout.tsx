@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Wordmark } from './Wordmark';
+import { VOXEL_APPS, VOXEL_STUDIO_URL } from '../lib/voxelApps';
+import { VoxelAppsFooterLinks, VoxelAppsMenu } from './VoxelApps';
 import { ArrowUpRight, PillLink } from './ui';
 
 const NAV = [
@@ -50,7 +52,8 @@ function Header() {
           ))}
         </nav>
 
-        <div className="hidden md:block">
+        <div className="hidden items-center gap-1 md:flex">
+          <VoxelAppsMenu />
           <PillLink to="/audit" size="sm" arrow>
             Open audit
           </PillLink>
@@ -94,6 +97,20 @@ function Header() {
               <PillLink to="/audit" arrow className="w-full">
                 Open audit
               </PillLink>
+            </div>
+            <p className="eyebrow pt-1 pb-2 text-muted">More Voxel apps</p>
+            <div className="grid grid-cols-2 gap-x-4 gap-y-1 pb-4 text-[0.86rem]">
+              {VOXEL_APPS.map((app) => (
+                <a
+                  key={app.href}
+                  href={app.href}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="py-1 text-body hover:text-ink"
+                >
+                  {app.name}
+                </a>
+              ))}
             </div>
           </nav>
         </div>
@@ -200,9 +217,20 @@ function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-2 border-t border-line pt-6 text-[0.78rem] text-muted sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 border-t border-line pt-6">
+          <p className="eyebrow text-muted">More Voxel apps</p>
+          <div className="mt-3">
+            <VoxelAppsFooterLinks />
+          </div>
+        </div>
+
+        <div className="mt-8 flex flex-col gap-2 border-t border-line pt-6 text-[0.78rem] text-muted sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {year} Voxel Networks · MIT licensed · Not affiliated with Google or Bing.
+            © {year}{' '}
+            <a className="hover:text-ink" href={VOXEL_STUDIO_URL} target="_blank" rel="noreferrer noopener">
+              Voxel Networks
+            </a>{' '}
+            · MIT licensed · Not affiliated with Google or Bing.
           </p>
           <p>Static QA only. No crawling, indexing or ranking guarantees.</p>
         </div>

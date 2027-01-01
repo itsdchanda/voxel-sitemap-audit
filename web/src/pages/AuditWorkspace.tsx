@@ -473,7 +473,7 @@ export function AuditWorkspace() {
           </div>
         ) : result && verdict && generatedAt ? (
           <>
-            <section aria-labelledby="report-heading" className="card overflow-hidden">
+            <section aria-labelledby="report-heading" className="card font-workspace overflow-hidden">
               <div className="flex flex-wrap items-start justify-between gap-4 p-5">
                 <div>
                   <div className="flex flex-wrap items-center gap-2">

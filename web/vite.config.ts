@@ -56,6 +56,9 @@ function seoFiles(): Plugin {
   const built = productionOrigin();
   return {
     name: 'voxel-seo-files',
+    transformIndexHtml(html) {
+      return html.replaceAll('__SITE_ORIGIN__', built);
+    },
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
         const path = (req.url ?? '').split('?')[0];
