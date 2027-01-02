@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Local XML sitemap QA. No network requests, dependencies or telemetry."""
 import argparse
+import csv
 from collections import Counter
 from datetime import date, datetime
 import json
@@ -115,11 +116,29 @@ def audit(paths, expected_origin=None):
     return {"files": files, "errors": counts["error"], "warnings": counts["warning"], "issues": issues}
 
 
+def csv_cell(text):
+    # CSV quoting alone does not stop spreadsheet formula evaluation.
+    if text.lstrip().startswith(("=", "+", "-", "@")) or text.startswith(("\t", "\r", "\n")):
+        return "'" + text
+    return text
+
+
+def write_csv(issues, stream):
+    columns = ("file", "severity", "code", "message", "url")
+    writer = csv.writer(stream, lineterminator="\n", quoting=csv.QUOTE_ALL)
+    writer.writerow(columns)
+    for issue in issues:
+        writer.writerow(csv_cell(issue.get(key, "")) for key in columns)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("files", nargs="+", help="Local, uncompressed UTF-8 sitemap XML files")
     parser.add_argument("--site", help="Expected origin, e.g. https://example.com")
-    parser.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
+    output = parser.add_mutually_exclusive_group()
+    output.add_argument("--csv", action="store_true",
+                        help="Write one CSV row per issue (file, severity, code, message, url)")
+    output.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
     parser.add_argument("--strict", action="store_true", help="Exit nonzero for warnings too")
     args = parser.parse_args(argv)
     origin = None
@@ -128,7 +147,9 @@ def main(argv=None):
         if not origin:
             parser.error("--site must be an absolute HTTP(S) URL without credentials or fragments")
     result = audit(args.files, origin)
-    if args.json:
+    if args.csv:
+        write_csv(result["issues"], sys.stdout)
+    elif args.json:
         print(json.dumps(result, indent=2, ensure_ascii=True))
     else:
         for item in result["issues"]:

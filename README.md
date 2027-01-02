@@ -50,7 +50,14 @@ Requires Node 20.19+ (Node 22 in CI and the sandbox).
 python3 voxel_sitemap_audit.py sitemap.xml
 python3 voxel_sitemap_audit.py sitemap.xml products.xml --site https://example.com --strict
 python3 voxel_sitemap_audit.py sitemap.xml --json
+python3 voxel_sitemap_audit.py sitemap.xml --csv > findings.csv
 ```
+
+Choose either `--csv` or `--json`. CSV contains one row per finding in report order.
+The header (`file,severity,code,message,url`) is present even for clean input.
+A missing URL is an empty cell. To reduce unintended spreadsheet formula
+evaluation, the exporter prefixes potentially formula-like cells with an
+apostrophe. Use JSON when exact original strings are needed.
 
 Use `--strict` to fail a CI build on warnings as well as errors. Exit code `0` means clean, `1` means at least one error (or a warning under `--strict`), `2` means invalid arguments.
 
